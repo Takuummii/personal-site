@@ -1,0 +1,17 @@
+.black {
+    background-color: #222325;
+}
+
+.white {
+    color: #e9ebde;
+}
+
+.top {
+    padding-bottom: 0px;
+}
+.intro {
+    object-position: center;
+    width: 80%;
+    max-height: 500px;
+    margin-bottom: 1rem;
+}

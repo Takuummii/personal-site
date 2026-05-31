@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 170px;
+    background-color: #32413e;
+    color: white;
+}
+
+li {
+    list-style: none;
+    margin-right: 10px;
+}
+
+.logo>img {
+    width: 100%;
+    height: 100%;
+    max-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-left: 50px;
+}
+
+.mumei {
+    width: 30%;
+    height: 30%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.heading {
+    font-size: 30px;
+
+}
+
+header {
+    position: fixed;
+    min-height: 75px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    padding: 0px 20px;
+    background-color: #2e6a6a;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+    }
+}
+
+.logo {
+    width: 60vw;
+}
+
+@media (max-width: 650px) {
+    .logo {
+        margin-top: 15px;
+        width: 100%;
+        position: relative;
+    }
+}
+
+.logo>img {
+    width: 100%;
+    height: 100%;
+    max-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-left: 20px;
+}
+
+@media (max-width: 650px) {
+    .logo>img {
+        margin: 0 auto;
+    }
+}
+
+nav {
+    font-weight: 400;
+}
+
+@media (max-width: 650px) {
+    nav {
+        margin-top: 10px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 0 50px;
+    }
+
+    nav li {
+        padding-bottom: 5px;
+    }
+}
+
+nav>ul {
+    width: 35vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+@media (max-width: 650px) {
+    nav>ul {
+        flex-direction: column;
+    }
+}
+
+#video {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#plushie {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.plushies {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: calc(100% / 2);
+    margin: 10px;
+    border: 1px solid #000;
+    border-radius: 3px;
+}
+
+.plushies>.level {
+    background-color: #2e6a6a;
+    color: white;
+    padding: 15px 0;
+    width: 100%;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.plushies>h2 {
+    margin-top: 15px;
+}
+
+.plushies>button {
+    border: 0;
+    margin: 15px 0;
+    background-color: #b5a782;
+    font-weight: 400;
+}
+
+.plushies>button:hover {
+    background-color: #99c5c4;
+    transition: background-color 1s;
+}
+
+.btn {
+    padding: 0 20px;
+    height: 40px;
+    font-size: 1em;
+    font-weight: 900;
+    text-transform: uppercase;
+    border: 3px black solid;
+    border-radius: 2px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.title {
+    text-align: center;
+}
+
+.plushies img {
+    height: 100%;
+    width: 100%;
+}
+
+@media (max-width: 800px) {
+    #plushie {
+        flex-direction: column;
+    }
+
+    .plushies {
+        max-width: 300px;
+        width: 100%;
+        margin: 0 auto;
+        margin-bottom: 10px;
+    }
+}
+
+#pricing input[type='submit'] {
+    max-width: 300px;
+    width: 100%;
+    height: 30px;
+    margin: 15px 0;
+    border: 0;
+    background-color: #b5a782;
+}
+
+#pricing input[type='submit']:hover {
+    background-color: #99c5c4;
+    transition: background-color 1s;
+}
+
+#pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 200px;
+    margin-top: 50px;
+}
+
+#pricing input[type='email'] {
+    max-width: 275px;
+    width: 100%;
+    padding: 5px;
+}
